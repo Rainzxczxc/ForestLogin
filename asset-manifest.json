@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ForestLogin/static/css/main.be9d7cc8.css",
+    "main.js": "/ForestLogin/static/js/main.57aea3a9.js",
+    "static/js/453.d4ea1681.chunk.js": "/ForestLogin/static/js/453.d4ea1681.chunk.js",
+    "index.html": "/ForestLogin/index.html",
+    "main.be9d7cc8.css.map": "/ForestLogin/static/css/main.be9d7cc8.css.map",
+    "main.57aea3a9.js.map": "/ForestLogin/static/js/main.57aea3a9.js.map",
+    "453.d4ea1681.chunk.js.map": "/ForestLogin/static/js/453.d4ea1681.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be9d7cc8.css",
+    "static/js/main.57aea3a9.js"
+  ]
+}
